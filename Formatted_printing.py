@@ -98,3 +98,60 @@ print(f'{"Total":<25}{total:>5}')
 print(f'{"Average":<25}{average:>5.2f}')
 print(f'{"Result":<25}{result:>5}')
 print("="*40)
+
+# Assignment 5
+
+customer = "Kaushal"
+
+food1 = "Fride Rice"
+qty_1= 2
+price_1 = 850
+rice_tot = qty_1*price_1
+
+food2 = "Kottu"
+qty_2 = 1
+price_2 = 700
+kottu_tot = qty_2*price_2
+
+food3 = "Coke"
+qty_3 = 3
+price_3 = 180
+coke_tat = qty_3*price_3
+
+service_cha_rate = 0.10
+discount_rate = 0.05
+
+total1 = price_1*qty_1
+total2 = price_2*qty_2
+total3 = price_3*qty_3
+subtotal= total1+total2+total3
+
+service_c = subtotal*service_cha_rate
+discount = subtotal*discount_rate
+
+gtrand_tot = subtotal+service_c-discount
+
+print()
+print("="*50)
+print(f'{"RESTAURANT RECEIPT":^50}')
+print("="*50)
+
+print("Customer name:",customer)
+print()
+
+print(f'{"Food":<20}{"Qty":<10}{"Price":<10}{"Total":>5}')
+print("-"*50)
+
+print(f'{food1:<20}{qty_1:<10}{price_1:<10}{rice_tot:>5,}')
+print(f'{food2:<20}{qty_2:<10}{price_2:<10}{kottu_tot:>5}')
+print(f'{food3:<20}{qty_3:<10}{price_3:<10}{coke_tat:>5}')
+print("-"*50)
+
+print(f'{"Subtotal:":<40}{subtotal:>5,}')
+print(f'{"Service Charge 10%:":<42}{service_c:>5,.2f}')
+print(f'{"Discount 5%:":<42}{discount:>5,.2f}')
+print(f'{"Grand Total:":<40}{gtrand_tot:>5,.2f}')
+print("="*50)
+
+print(f'{"Thank You, "}{customer}')
+      
